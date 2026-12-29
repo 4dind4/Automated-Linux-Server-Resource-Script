@@ -1,0 +1,10 @@
+    1  apt update
+    2  mkdir shell_scripting
+    3  cd shell_scripting
+    4  nano script.sh
+    5  fg
+    6  chmod +x script.sh
+    7  ./script.sh
+    8  nano script.sh
+    9  ./script.sh
+   10  history > history.txt
